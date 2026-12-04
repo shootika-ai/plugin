@@ -62,8 +62,11 @@ The full guides are at [docs.shootika.com/ai-assistants](https://docs.shootika.c
 
 ## Install
 
-**Claude.ai and ChatGPT:** find Shootika in your assistant's directory, or add
-a custom connector with the URL `https://mcp.shootika.com`.
+**ChatGPT:** open the [Shootika plugin](https://chatgpt.com/plugins/plugin_asdk_app_6adba71b5328819192a63ad9ae05d408)
+in ChatGPT's plugin directory and click Install plugin.
+
+**Claude.ai:** find Shootika in Claude's directory, or add a custom connector
+with the URL `https://mcp.shootika.com`.
 
 **Claude Code**
 

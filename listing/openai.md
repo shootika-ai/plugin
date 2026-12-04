@@ -5,6 +5,10 @@ The answers for platform.openai.com/plugins. The ZIP is
 listing fields, starter prompts and the eight review test cases are read from
 `shootika/.codex-plugin/plugin.json`; edit the manifest, not the form.
 
+## Status
+
+Published 2026-12-04, version 0.2.1: <https://chatgpt.com/plugins/plugin_asdk_app_6adba71b5328819192a63ad9ae05d408>.
+
 ## Prerequisites outside this repository
 
 - A verified developer or business identity on the OpenAI organization, with

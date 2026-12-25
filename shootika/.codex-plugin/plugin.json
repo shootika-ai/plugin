@@ -1,6 +1,6 @@
 {
   "name": "shootika",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Shoot on-model product photos for your store from your AI assistant: find products without model photos, start shoots, review the frames and publish the ones you approve. Works with a Shopify store or any other online store.",
   "author": {
     "name": "Dimenso",
@@ -35,7 +35,7 @@
     "com.openai": {
       "onboardingSkill": "./skills/connect/SKILL.md",
       "publication": {
-        "release_notes": "Four skills: shoot products, review frames, cast models, connect. README rewritten as the listing."
+        "release_notes": "Adds video: a short video made from a finished frame, with a new make-videos skill and five video tools."
       },
       "review": {
         "test_cases": {

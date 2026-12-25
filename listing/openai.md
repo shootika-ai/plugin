@@ -37,10 +37,15 @@ Published 2026-12-04, version 0.2.1: <https://chatgpt.com/plugins/plugin_asdk_ap
 | `list_scenes` | true | false | false | Lists the store's scenes; changes nothing. |
 | `list_shoots` | true | false | false | Lists the store's frames; changes nothing. |
 | `get_shoot` | true | false | false | Returns one frame, waiting briefly for it to finish; changes nothing. |
+| `list_video_presets` | true | false | false | Lists the motions a video can have and how many frames one uses; changes nothing. |
+| `list_videos` | true | false | false | Lists the store's videos; changes nothing. |
+| `get_video` | true | false | false | Returns one video, waiting briefly for it to finish; changes nothing. |
 | `add_product` | false | false | true | Adds a product to the store's own catalog in Shootika; nothing is deleted or overwritten. Open world: it fetches photos from public image URLs the person gives. |
 | `add_product_image` | false | false | true | Adds a photo to a product; nothing is deleted or overwritten. Open world: it fetches the photo from a public image URL. |
 | `request_scene` | false | false | false | Asks Shootika to prepare a scene; free, idempotent, nothing deleted. |
 | `start_shoot` | false | true | false | Uses one frame of the allowance already included in the merchant's Shootika account, which cannot be undone; the description tells the assistant to ask first. |
+| `start_video` | false | true | false | Uses several frames of the allowance already included in the merchant's Shootika account, which cannot be undone; the description tells the assistant to ask first. A video that fails gives them back. |
+| `redo_video` | false | false | false | Makes a finished video again from the same frame; it uses no frames, and nothing is deleted or overwritten. |
 | `approve_frame` | false | true | true | Changes the live product page on Shopify stores, where shoppers see it; the description tells the assistant to show the frame and ask first. Open world: it writes to the merchant's Shopify store. |
 | `remove_frame` | false | true | true | Removes a photo from the live product page on Shopify stores; the description tells the assistant to ask first. Open world: it writes to the merchant's Shopify store. |
 

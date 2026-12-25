@@ -41,6 +41,7 @@ shoppers. This skill shows frames and acts only on a clear yes.
   `get_account` and confirm first, as `shoot-products` does.
 - For a different model, style or pose, use `cast-models` to prepare the
   scene, then shoot.
+- To turn a frame into a short video, use `make-videos`.
 
 ## What is live
 

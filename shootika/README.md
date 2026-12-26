@@ -14,17 +14,19 @@ like, in the same conversation where you do the rest of your work.
 - "Shoot my newest product on a model and show me the frames."
 - "Show me the frames from today and publish the second one."
 
-The plugin adds four skills that walk the assistant through those jobs:
+The plugin adds five skills that walk the assistant through those jobs:
 `shoot-products` (find products, pick a photo and a scene, start shoots and
 wait for the frames), `review-frames` (show frames, publish or take back the
-ones you choose), `cast-models` (pick the model, pose and style, or set up one
-house model for the whole catalog) and `connect` (what the connection asks for
-and how to change it).
+ones you choose), `make-videos` (turn a finished frame into a short video of
+the model moving), `cast-models` (pick the model, pose and style, or set up
+one house model for the whole catalog) and `connect` (what the connection asks
+for and how to change it).
 
 ## How it treats your store
 
-- **Every shoot uses one frame.** The assistant checks how many frames your
-  store has available and asks before starting shoots you did not ask for.
+- **Every shoot uses one frame, and a video uses several.** The assistant
+  checks how many frames your store has available, says how many a video
+  needs, and asks before starting anything you did not ask for.
 - **Nothing is published until you say so.** The assistant shows you each
   frame and waits for a clear yes. On a Shopify store, an approved frame goes
   on the live product page, where shoppers see it. On a web app store it is
@@ -47,7 +49,7 @@ do:
 |---|---|
 | Read | See your account, products, models, styles, scenes and shoots |
 | Catalog | Add products and product photos (web app stores only) |
-| Shoot | Request scenes and start shoots, which use your store's frames |
+| Shoot | Request scenes and start shoots and videos, which use your store's frames |
 | Publish | Approve frames onto your products, and take them back off |
 
 You can see and disconnect every connected assistant, and disconnecting stops
@@ -87,7 +89,7 @@ codex plugin add shootika@shootika
 ## What this plugin sends and fetches
 
 The plugin runs no code on your computer. It is one remote MCP server
-reference and four skills written in plain text.
+reference and five skills written in plain text.
 
 - Your assistant talks to three Shootika addresses, all over HTTPS: the tools
   at `https://mcp.shootika.com`; sign-in and tokens at
@@ -97,13 +99,14 @@ reference and four skills written in plain text.
   you disconnect.
 - With the Read permission, the assistant reads your Shootika account, your
   products and their photos, the model, style and scene library, and your
-  shoots and frames. With Catalog it adds products and photos; with Shoot it
-  requests scenes and starts shoots; with Publish it approves frames onto your
+  shoots, frames and videos. With Catalog it adds products and photos; with Shoot
+  it requests scenes and starts shoots and videos; with Publish it approves frames onto your
   products and takes them off.
 - Product photos you add by URL are fetched by Shootika's servers, not by the
   plugin or your assistant.
 - Frame previews come back to your assistant as small images, with a link to
-  the full-size image on Shootika's servers.
+  the full-size image on Shootika's servers. A video comes back as a link to
+  the video file, with a small image of the frame it starts on.
 - The plugin stores nothing itself and sends nothing to any other service.
 
 ## Privacy

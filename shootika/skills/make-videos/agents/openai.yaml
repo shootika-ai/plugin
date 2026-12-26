@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make videos"
+  short_description: "Turn a frame into a video"
+  default_prompt: "Use $make-videos to turn my latest frame into a short video."

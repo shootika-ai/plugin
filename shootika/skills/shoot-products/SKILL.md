@@ -63,6 +63,9 @@ frames are ready"; `review-frames` takes over from there.
 Hand the ready frames to `review-frames`: each preview, its full-size link,
 and the question of which to publish. Finish by saying how many frames remain.
 
+For a ready frame of a person wearing or carrying the product, you may also
+offer a short video of it (`make-videos`). Never start one unasked.
+
 ## If a tool refuses
 
 A tool that answers that the connection is not allowed to use it names the

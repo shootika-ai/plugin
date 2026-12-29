@@ -5,10 +5,10 @@ description: Turn a finished Shootika frame into a short video of the model movi
 
 # Make videos with Shootika
 
-A video is about five seconds long and starts on a finished frame: the model
-in that photo stands, turns or the camera moves in on the fabric. It is made
-from a frame the person already has, so the product looks the way it does in
-that photo.
+A video is about five seconds long and starts on a finished frame: the photo
+is put in motion, for example the model stands in place or turns, or the
+camera moves in on a detail. It is made from a frame the person already has,
+so the product looks the way it does in that photo.
 
 ## Check that video is available
 
